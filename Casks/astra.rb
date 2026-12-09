@@ -1,6 +1,6 @@
 cask "astra" do
-  version "0.1.48"
-  sha256 "6a00a8d460db669994e8b34915593647e656e568e41d76091e231fcf5eda8db4"
+  version "0.1.49"
+  sha256 "838963e7daca9276f658fa5fd6926b64d36fd19f9f649adc91538824a6eaa1cb"
 
   url "https://github.com/skylight-f/zeus/releases/download/skylight-v#{version}/Astra-#{version}-arm64.dmg"
   name "Astra"
@@ -15,9 +15,9 @@ cask "astra" do
   uninstall quit: "dev.hypha.zeus"
 
   zap trash: [
-    "~/Library/Application Support/Zeus",
+    "~/Library/Application Support/Astra",
     "~/Library/Caches/dev.hypha.zeus",
-    "~/Library/Logs/Zeus",
+    "~/Library/Logs/Astra",
     "~/Library/Preferences/dev.hypha.zeus.plist",
   ]
 end
