@@ -1,9 +1,9 @@
 cask "astragit" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.48"
-  sha256 arm:   "106fc7749bc6206439aadb592f3a28c292100be7f00946610da543628f052fdf",
-         intel: "386454a9ec289402035207a5389501ddca836784b8a334e3a01738d389584d3c"
+  version "0.1.49"
+  sha256 arm:   "5a0eb59bc3f4f6b0935d34f2888c57025076fe601d90ccf772e8ab64abdd7877",
+         intel: "d54c1835b6d8c0f00201933aeee02dacca47b7b394934b52b7b1b700e309cd50"
 
   url "https://github.com/skylight-f/AstraGit/releases/download/v#{version}/AstraGit-#{version}-#{arch}.dmg"
   name "AstraGit"
