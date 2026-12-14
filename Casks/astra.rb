@@ -1,11 +1,11 @@
 cask "astra" do
-  version "0.1.66"
-  sha256 "82f2574b5560e0556542a63b33ca2b0e41f99a334f760d9466225fea9644ae47"
+  version "0.1.67"
+  sha256 "094df3ac147c7ba647c282161f836099d8baf459634c5eb05b2e6ae278073dd2"
 
-  url "https://github.com/skylight-f/zeus/releases/download/skylight-v#{version}/Astra-#{version}-arm64.dmg"
+  url "https://github.com/skylight-f/Astra/releases/download/skylight-v#{version}/Astra-#{version}-arm64.dmg"
   name "Astra"
   desc "Local-first AI development workbench"
-  homepage "https://github.com/skylight-f/zeus"
+  homepage "https://github.com/skylight-f/Astra"
 
   depends_on macos: :ventura
   depends_on arch: :arm64
