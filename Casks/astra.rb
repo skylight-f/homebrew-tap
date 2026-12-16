@@ -1,8 +1,8 @@
 cask "astra" do
-  version "0.1.84"
-  sha256 "a53f70690ce0dab9d9d01234f0c84a9f5a7842677ab4c45cba9222859ecc527c"
+  version "0.1.85"
+  sha256 "787f16ff3727e0cfe71404b1bc3459b8d3a8e6ff1d3661368b5f230b8207a9a8"
 
-  url "https://github.com/skylight-f/Astra/releases/download/skylight-v#{version}/Astra-#{version}-arm64.dmg"
+  url "https://github.com/skylight-f/Astra/releases/download/#{version}/Astra-#{version}-arm64.dmg"
   name "Astra"
   desc "Local-first AI development workbench"
   homepage "https://github.com/skylight-f/Astra"
