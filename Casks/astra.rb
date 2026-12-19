@@ -1,6 +1,6 @@
 cask "astra" do
-  version "0.1.120"
-  sha256 "8de41d884e52ad1d7e7a461d8779b6d3e9a32983e772da0b1c6f380d8be6ab43"
+  version "0.1.121"
+  sha256 "92fcf3381229c4cd88be3fb8f21e23bf3911c5ecde488c62e82122823e2cc679"
 
   url "https://github.com/skylight-f/Astra/releases/download/#{version}/Astra-#{version}-arm64.dmg"
   name "Astra"
@@ -12,12 +12,12 @@ cask "astra" do
 
   app "Astra.app"
 
-  uninstall quit: "dev.hypha.zeus"
+  uninstall quit: "dev.hypha.astra"
 
   zap trash: [
     "~/Library/Application Support/Astra",
-    "~/Library/Caches/dev.hypha.zeus",
+    "~/Library/Caches/dev.hypha.astra",
     "~/Library/Logs/Astra",
-    "~/Library/Preferences/dev.hypha.zeus.plist",
+    "~/Library/Preferences/dev.hypha.astra.plist",
   ]
 end
