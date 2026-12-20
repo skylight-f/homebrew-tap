@@ -1,6 +1,6 @@
 cask "astra" do
-  version "0.1.126"
-  sha256 "7ec1a2cd141d6a33c2ffaa2c220ee9ebbb2d9301c0c266fac7b82a06867e0443"
+  version "0.1.127"
+  sha256 "2b987b04f280b3fb0c12e1217c013131f607b3191a7de4e73478127e8f93df5d"
 
   url "https://github.com/skylight-f/Astra/releases/download/#{version}/Astra-#{version}-arm64.dmg"
   name "Astra"
